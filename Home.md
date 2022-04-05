@@ -8,4 +8,8 @@ The  group members are:
 
 
 # Resource List
-Please find our completed resource list [Here](https://github.com/SassEIT22/SassAgile22A/blob/master/config.txt)
+Please find our stakeholder register here
+Please find Persona 1 here
+Please find Persona 2 here
+Please find Persona 3 here
+Please find
