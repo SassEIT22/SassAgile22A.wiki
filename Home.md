@@ -5,11 +5,19 @@ The  group members are:
 * Sass Russell
 * Elisa Bertoni
 
+# Resource Needs
 
+# Meeting Reports
+* Please find meeting report 1 here
+* Please find meeting report 2 here
+* Please find meeting report 3 here
 
-# Resource List
+# Stakeholder Register
 Please find our stakeholder register here
-Please find Persona 1 here
-Please find Persona 2 here
-Please find Persona 3 here
-Please find
+
+# Personas
+* Please find Persona 1 here
+* Please find Persona 2 here
+* Please find Persona 3 here
+
+
